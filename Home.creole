@@ -1,0 +1,6 @@
+=== Todo ===
+* Implement an About box
+** Attribute Russ Sayers (of Tin Isles blog)
+** License information
+** Used technology
+* ... (suggestions welcome)

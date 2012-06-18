@@ -1,1 +1,0 @@
-Welcome to the html5-google-authenticator wiki!
