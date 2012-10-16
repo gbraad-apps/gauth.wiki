@@ -11,6 +11,15 @@ Enter the secret you have been given by the service for which you want to have t
 
 If you are using Google, do not use an application-specific passwords to generate a response. They are not meant to be used this way.
 
+Versions
+--------
+* [Deployed test version](http://gauth.apps.gbraad.nl "Test version")
+* [PhoneGap builds for WebOS and Android](http://build.phonegap.com/apps/135419/share "PhoneGap Build")
+* [Extension for
+Chrome](https://chrome.google.com/webstore/detail/ilgcnhelpchnceeipipijaljkblbcobl?utm_source=chrome-ntp-icon
+"Chrome extension")
+* [node-webkit package](https://github.com/downloads/gbraad/html5-google-authenticator/gauth-v0.9b36-1b25caae.nw "node-webkit package")
+
 Get in touch
 ------------
 Please let me know about any problems before you make a review in the store since I cannot answer you there. Send an email or [report an issue](https://github.com/gbraad/html5-google-authenticator/issues/new). You can find the contact info in the about dialog.
