@@ -7,3 +7,4 @@ This page contains a list of known supported services or products for which this
 * Dreamhost
 * WordPress
 * Okta
+* WHCMS (bug exists as currently their manual code is wrong)
