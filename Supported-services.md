@@ -11,4 +11,4 @@ This page contains a list of known supported services or products for which this
 * WHCMS (bug exists as currently their manual code is wrong)
 
 
-If you are not sure if it will work, just try. If you want to be sure, be sure to have their referred implementation ready at hand (and jot down or copy their manual code or barcode, to prevent any accidental lockout). There is no harm in using the barcode or manual code in more than one application as the generated codes are based on time.
+If you are not sure if it will work, just try. If you want to be sure, have their referred implementation ready at hand (and jot down or copy their manual code or barcode, to prevent any accidental lockout). There is no harm in using the barcode or manual code in more than one application as the generated codes are based on time.
