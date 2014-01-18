@@ -7,7 +7,7 @@ Not just to secure your GMail account, but also extremely helpful to tighten the
 
 * [Instructions](Instructions)
 * [Versions](Versions)
-* [Get in touch](Get in touch)
+* [Get in touch](Get-in-touch)
 
 Notice
 ------
