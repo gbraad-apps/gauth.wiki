@@ -5,9 +5,9 @@ A simple application which generates TOTP tokens when multi-factor authenticatio
 
 Not just to secure your GMail account, but also extremely helpful to tighten the security of your SSH connection as instructed at http://www.mnxsolutions.com/security/two-factor-ssh-with-google-authenticator.html
 
-* [Instructions](Instructions)
-* [Versions](Versions)
-* [Get in touch](Get-in-touch)
+* [Instructions](wiki/Instructions)
+* [Versions](wiki/Versions)
+* [Get in touch](wiki/Get-in-touch)
 
 Notice
 ------
