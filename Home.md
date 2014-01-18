@@ -8,6 +8,7 @@ Not just to secure your GMail account, but also extremely helpful to tighten the
 * [Instructions](wiki/Instructions)
 * [Versions](wiki/Versions)
 * [Get in touch](wiki/Get-in-touch)
+* [Supported services](wiki/Supported-services)
 
 Notice
 ------
