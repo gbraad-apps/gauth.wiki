@@ -1,5 +1,5 @@
-Welcome to GAuth Authenticator
-------------------------------
+Welcome to GAuth
+----------------
 
 A simple application which generates TOTP tokens when multi-factor authentication is used with your Google account. It implements RFC4226 (HMAC-based OTP) and has been tested to work with Google Authenticator, Dropbox, Dreamhost and Amazon.
 
