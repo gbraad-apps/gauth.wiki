@@ -1,4 +1,4 @@
-This page contains a list of known supported services or products for which this application can be used. Be aware that this list is not complete, however it should work with all services that adhere to RFC4226 (HMAC-based OTP) or RFC6238 (Time-based OTP).
+This page contains a list of known supported services or products for which this application can be used. Be aware that this list is not complete, however it should work with all services that adhere to [RFC4226](https://tools.ietf.org/html/rfc4226) ([HMAC-based OTP] (https://en.wikipedia.org/wiki/HMAC-based_One-time_Password_Algorithm)) or [RFC6238](https://tools.ietf.org/html/rfc6238) ([Time-based OTP](https://en.wikipedia.org/wiki/Time-based_One-time_Password_Algorithm)).
 
 * Google SSO using 2-Factor Authentication as used by all Google services
 * Amazon AWS
